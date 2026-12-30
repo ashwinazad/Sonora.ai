@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Node / Frontend / Electron
+node_modules/
+frontend/dist/
+desktop/dist/
+desktop/release/
+*.tsbuildinfo
+
+# AI Models & Storage (never commit large binaries or personal audio)
+models/
+backend/bin/
+storage/imports/
+storage/stems/
+storage/projects/
+storage/exports/
+storage/cache/
+storage/backups/
+*.db
+*.sqlite
+*.sqlite3
+
+# Audio / Media test files
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.aac
+*.ogg
+*.mp4
+*.mkv
+
+# Environment & IDE
+.env
+.env.local
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
